@@ -22,7 +22,7 @@ import {
 
 import "./VisualStudioPage.css";
 
-const SERVER_URL = "http://127.0.0.1:8765";
+const SERVER_URL = "";
 const API_URL = `${SERVER_URL}/api`;
 
 export default function VisualStudioPage({

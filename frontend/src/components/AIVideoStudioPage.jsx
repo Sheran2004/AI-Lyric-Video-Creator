@@ -18,7 +18,7 @@ import {
 
 import "./AIVideoStudioPage.css";
 
-const BASE_URL = "http://127.0.0.1:8765";
+const BASE_URL = "";
 const API = `${BASE_URL}/api/ai-video`;
 
 const MODES = [

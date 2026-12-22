@@ -28,7 +28,7 @@ import {
 
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8765/api";
+const API_URL = "/api";
 
 const navigation = [
   { name: "Dashboard", icon: LayoutDashboard },

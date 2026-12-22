@@ -1,69 +1,32 @@
+@'
 
-# Python
-__pycache__/
-*.py[cod]
-venv/
-.venv/
-.venv*/
-env/
-
-# Node.js
-node_modules/
-dist/
-build/
-.cache/
-.webpack-cache/
-
-# Environment variables and secrets
+# Local deployment and credentials
+/Caddyfile
 .env
 .env.*
 !.env.example
-*.pem
-*.key
+ngrok.yml
+ngrok.yaml
 
-# Generated project data
-backend/storage/*
-!backend/storage/.gitkeep
+# Local project data
+/backend/storage/
+
+# Backups
+/deployment_backup/
+/integration_backup/
+*.backup
+*.bak
+
+# Dependencies and generated files
+/venv/
+/frontend/node_modules/
+/frontend/dist/
+__pycache__/
+*.pyc
 
 # AI models
-*.ckpt
 *.safetensors
+*.ckpt
 *.gguf
-*.bin
-*.pth
-*.onnx
-*.pt
-
-# Generated media
-*.mp4
-*.mp3
-*.wav
-*.webm
-*.avi
-*.mov
-
-# Temporary files
-*.tmp
-*.part
-*.log
-
-# Development backups
-integration_backup/
-final_integration.py
-
-# IDE
-.vscode/
-.idea/
-
-# Operating system
-.DS_Store
-Thumbs.db
-Desktop.ini
-# Private reports and development files
-/ANALYSIS_SUMMARY.md
-/INSPECTION_REPORT.md
-/hello.py
-/backend/app/main.py.backup
-/frontend/src/App-backup.jsx
-/frontend/src/App.jsx.backup
-/whisper.cpp/
+ggml-*.bin
+'@ | Add-Content .gitignore

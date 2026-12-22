@@ -40,6 +40,16 @@ module.exports = {
     port: 5173,
     hot: true,
     historyApiFallback: true,
+
+    proxy: [
+      {
+        context: ["/api"],
+        target: "http://127.0.0.1:8765",
+        changeOrigin: true,
+        timeout: 0,
+        proxyTimeout: 0,
+      },
+    ],
     open: false,
   },
 };

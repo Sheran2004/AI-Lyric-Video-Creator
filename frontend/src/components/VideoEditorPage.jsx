@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+﻿import { useState, useEffect, useRef } from "react";
 
 import {
   Film,
@@ -20,7 +20,7 @@ import {
 
 import "./VideoEditorPage.css";
 
-const BASE_URL = "http://127.0.0.1:8765";
+const BASE_URL = window.location.origin;
 const API_URL = `${BASE_URL}/api`;
 
 function formatTime(seconds) {
@@ -462,7 +462,7 @@ function EditorWorkspace({ project, setProjects }) {
         <div className="ve-project-info">
           <strong>{project.name}</strong>
           <span>
-            {scenes.length} scenes · {formatTime(duration)}
+            {scenes.length} scenes Â· {formatTime(duration)}
           </span>
         </div>
 

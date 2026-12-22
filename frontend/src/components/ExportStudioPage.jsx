@@ -15,7 +15,7 @@ import {
 
 import "./ExportStudioPage.css";
 
-const BASE = "http://127.0.0.1:8765";
+const BASE = "";
 
 async function request(url, options) {
   const response = await fetch(url, options);
